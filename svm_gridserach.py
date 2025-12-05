@@ -1,6 +1,4 @@
-（无主题）
-计算机学院物联网工程2302廖<2166015454@qq.com>
-3028137113<3028137113@qq.com>
+
 import os
 import numpy as np
 from sklearn.svm import SVC
